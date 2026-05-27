@@ -10,6 +10,7 @@
 		1516AAB89D1AE180C404CFCB /* CurrencyCode.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70E33FC0E10A4132D8AAAEAD /* CurrencyCode.swift */; };
 		18448FCAEE6C729ADC22B4F3 /* SharedStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 923DAE9F3B1CE8190633090D /* SharedStore.swift */; };
 		2122CBD065BF60C4CE86BD9B /* GuCurrencyWidgetBundle.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8858F0BFE012074D5ADD234 /* GuCurrencyWidgetBundle.swift */; };
+		279E687249372EFFB5044FEB /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = DABB003EA3B3C2478B0BEA83 /* Localizable.xcstrings */; };
 		29157D760D8847E2C2B48DAD /* CalculatorWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33B2BDF02F38F8B4E069A008 /* CalculatorWidget.swift */; };
 		3E92216C133D64A2A90A5090 /* GuCurrencyWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 2D0BA90E7BE67979FFC12FC8 /* GuCurrencyWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		4FA7BC98A4B52D6701F9538D /* PairTrendWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2062E4C7A98E7F2802DAE66B /* PairTrendWidget.swift */; };
@@ -76,6 +77,7 @@
 		A483344CFF5062946F940591 /* CurrencyEntity.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = CurrencyEntity.swift; sourceTree = "<group>"; };
 		B8858F0BFE012074D5ADD234 /* GuCurrencyWidgetBundle.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GuCurrencyWidgetBundle.swift; sourceTree = "<group>"; };
 		D296E5B243759085D823B151 /* RateProviding.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = RateProviding.swift; path = GuCurrency/Networking/RateProviding.swift; sourceTree = SOURCE_ROOT; };
+		DABB003EA3B3C2478B0BEA83 /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; name = Localizable.xcstrings; path = GuCurrency/Localizable.xcstrings; sourceTree = SOURCE_ROOT; };
 		EDBA09DF3DB64CCA6E06FF7A /* FrankfurterRateFetcher.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = FrankfurterRateFetcher.swift; path = GuCurrency/Networking/FrankfurterRateFetcher.swift; sourceTree = SOURCE_ROOT; };
 /* End PBXFileReference section */
 
@@ -198,6 +200,7 @@
 				110A9937090D3D6D2B378E18 /* RateSnapshot.swift */,
 				EDBA09DF3DB64CCA6E06FF7A /* FrankfurterRateFetcher.swift */,
 				923DAE9F3B1CE8190633090D /* SharedStore.swift */,
+				DABB003EA3B3C2478B0BEA83 /* Localizable.xcstrings */,
 			);
 			name = WidgetShared;
 			sourceTree = "<group>";
@@ -362,6 +365,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				279E687249372EFFB5044FEB /* Localizable.xcstrings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

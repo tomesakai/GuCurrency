@@ -254,10 +254,10 @@ private struct AddCustomPairView: View {
         NavigationStack {
             Form {
                 Picker("From", selection: $base) {
-                    ForEach(CurrencyCode.catalog) { Text("\($0.code) — \($0.localizedName)").tag($0) }
+                    ForEach(CurrencyCode.sortedCatalog) { Text("\($0.code) — \($0.localizedName)").tag($0) }
                 }
                 Picker("To", selection: $quote) {
-                    ForEach(CurrencyCode.catalog) { Text("\($0.code) — \($0.localizedName)").tag($0) }
+                    ForEach(CurrencyCode.sortedCatalog) { Text("\($0.code) — \($0.localizedName)").tag($0) }
                 }
             }
             .navigationTitle("Add Pair")
