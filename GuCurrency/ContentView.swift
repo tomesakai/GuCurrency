@@ -1,24 +1,30 @@
-//
-//  ContentView.swift
-//  GuCurrency
-//
-//  Created by Tomesakai Verre on 2026/5/24.
-//
-
 import SwiftUI
 
 struct ContentView: View {
-    var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
-        }
-        .padding()
-    }
-}
+    let conversion: ConversionStore
+    let trend: TrendStore
+    let preferences: SyncedPreferences
 
-#Preview {
-    ContentView()
+    var body: some View {
+        TabView {
+            Tab("Convert", systemImage: "function") {
+                NavigationStack {
+                    ConversionListView(store: conversion)
+                }
+            }
+
+            Tab("Trend", systemImage: "chart.xyaxis.line") {
+                NavigationStack {
+                    RateTrendView(store: trend, currencies: conversion.tracked)
+                }
+            }
+
+            Tab("Settings", systemImage: "gearshape") {
+                NavigationStack {
+                    SettingsView(preferences: preferences, conversion: conversion, trend: trend)
+                }
+            }
+        }
+        .environment(preferences)
+    }
 }
